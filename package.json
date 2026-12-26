@@ -1,0 +1,6 @@
+{
+  "name": "mis-gastos",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=18" }
+}
